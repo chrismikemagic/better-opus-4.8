@@ -122,7 +122,7 @@ Booked Solid OS is an AI booking system for entertainers that turns scattered
 inquiries into booked, paid gigs without the back-and-forth. The patterns in
 this repo are being implemented into it, so the same Opus 4.8 sessions that run
 the product hit top-tier quality through structure rather than a top-tier price.
-Learn more or get the skill at https://chrismichael.site.
+Learn more or get the skill at https://chrismichael.site/booked-solid.html.
 
 ## Credit
 
