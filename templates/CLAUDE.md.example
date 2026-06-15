@@ -1,0 +1,46 @@
+# <Project name>
+
+<Two or three sentences: what this project is and who uses it.>
+
+## Commands
+
+- Install: `<command>`
+- Run (dev): `<command>`
+- Test: `<command>`
+- Lint: `<command>`
+- Typecheck: `<command>`
+
+(Real commands that work today, copied from a terminal. The agent will trust
+these. Wrong commands here cost more than a blank section.)
+
+## Boundaries (do not edit)
+
+- `<path>` <why: generated, vendored, secrets>
+- `<path>` <why>
+
+Back the important boundaries with permission settings, not just this list.
+
+## Conventions
+
+- Test framework: `<name>`, tests live in `<path>`.
+- New <modules/components/routes> go in `<path>`.
+- <Naming or structure pattern the code actually follows.>
+
+## Known traps
+
+- <The thing that looks wrong but is intentional.>
+- <The file that is generated and must not be hand edited.>
+- <The migration mid-flight, if any.>
+
+## Workflow
+
+This repo uses the better-opus-4.8 loop: plan non-trivial changes before
+coding, verify premises with a fresh agent, review with parallel lenses and
+refute high findings, QA with real screenshots. The full loop and the
+opus-workflow skill walk it.
+
+# Compact instructions
+
+When summarizing this conversation, always preserve: the approved plan and its
+decisions, the current step, any active constraint the user stated, and the most
+recent failing test or command output.
