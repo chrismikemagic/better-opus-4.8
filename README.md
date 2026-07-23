@@ -145,3 +145,7 @@ MIT. See [LICENSE](LICENSE). Built by Christian Michael Clarelli.
 The tool-specific claims trace to the official Claude Code docs at
 https://code.claude.com/docs and should be re-checked against them, since
 tool behavior drifts.
+
+## Part of Claude Toolkit
+
+This is one of a few open tools I built to make Claude Code run better. See the full set at [claude-toolkit](https://github.com/chrismikemagic/claude-toolkit).
